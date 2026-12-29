@@ -59,7 +59,7 @@ Steps are in the [manifest](https://github.com/Synkaeon/manifest) README.
 
 ## Links
 
-[Manifest](https://github.com/Synkaeon/manifest) · [Aeon Lab](https://github.com/Synkaeon/packages_apps_AeonLab) · [Device trees](https://github.com/Synkaeon-Devices) · [OTA](https://github.com/Synkaeon/OTA)
+[Manifest](https://github.com/Synkaeon/manifest) · [Aeon Lab](https://github.com/Synkaeon/packages_apps_AeonLab) · [Device trees](https://github.com/Synkaeon-Devices) · [OTA](https://github.com/Synkaeon/OTA) · [Report a bug](https://github.com/Synkaeon/issue_tracker/issues/new/choose)
 
 ---
 
