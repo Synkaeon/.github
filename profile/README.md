@@ -1,6 +1,6 @@
 <div align="center">
 
-![Synkaeon](https://github.com/Synkaeon/.github/raw/refs/heads/main/profile/Banner.svg)
+![Synkaeon](https://github.com/Synkaeon/.github/raw/refs/heads/main/profile/Banner-animated.svg)
 
 **Synkaeon** (/sɪŋkˈeɪ.ɒn/ *sink-AY-on*) is an Android-based custom ROM.<br/>The name joins **synk**, from "sync", and **aeon**, an age or a very long span of time.
 
